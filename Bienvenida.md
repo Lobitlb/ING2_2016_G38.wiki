@@ -6,5 +6,4 @@ Atte, Los miembros del grupo 38 LoSaPa.
 Lo Biundo, Tomás
 Pappalardo, Juan Manuel
 Sarti, Juan
-
-                                          !(http://i.imgur.com/l5CxBoP.jpg)
+!(http://i.imgur.com/l5CxBoP.jpg)
