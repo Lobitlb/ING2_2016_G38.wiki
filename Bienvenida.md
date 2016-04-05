@@ -7,4 +7,4 @@ Lo Biundo, Tomás
 Pappalardo, Juan Manuel
 Sarti, Juan
 
-                                          (http://i.imgur.com/l5CxBoP.jpg)
+                                          !(http://i.imgur.com/l5CxBoP.jpg)
